@@ -1,0 +1,83 @@
+import { motion as Motion } from "framer-motion";
+import Us from "../assets/Us.jpeg";
+
+const Hero = () => {
+  const date = new Intl.DateTimeFormat("en-US", {
+    weekday: "long",
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+  }).format(new Date());
+
+  return (
+    <header id="top" className="newspaper-shell">
+      <div className="masthead">
+        <div className="masthead-side">
+          <strong>Friday Edition</strong><br />
+          New Delhi, India<br />
+          Vol. I • No. 01
+        </div>
+        <div>
+          <h1 className="masthead-name">
+            <span className="oldstyle">The</span> Utkarsh Times
+          </h1>
+          <p className="masthead-tagline">Ideas. Interfaces. Impact.</p>
+        </div>
+        <div className="masthead-side right">
+          <strong>First Edition</strong><br />
+          Special Portfolio Issue<br />
+          Est. 2024
+        </div>
+      </div>
+      <div className="edition-bar">
+        <span>{date}</span>
+        <span>A Portfolio by Utkarsh Sharma</span>
+        <span>Frontend • React • Machine Learning</span>
+      </div>
+
+      <div className="hero-grid">
+        <Motion.div
+          className="hero-copy"
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.65 }}
+        >
+          <span className="section-kicker">Cover Story</span>
+          <h2 className="hero-headline">Who is Utkarsh?</h2>
+          <p className="hero-subtitle">
+            A React Developer Building the Web, One Experience at a Time.
+          </p>
+          <p className="hero-intro">
+            With a passion for clean code, intuitive design, and impactful
+            solutions, Utkarsh Sharma builds responsive, production-ready
+            applications using modern frontend technologies. This portfolio
+            reflects real projects, technology that solves problems, and a
+            journey defined by continuous learning.
+          </p>
+          <a className="scroll-link" href="#about">
+            Scroll to discover the story ↓
+          </a>
+        </Motion.div>
+
+        <Motion.figure
+          className="hero-photo-wrap"
+          initial={{ opacity: 0, scale: 0.985 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.75, delay: 0.12 }}
+        >
+          <img
+            className="hero-photo"
+            src={Us}
+            alt="Utkarsh Sharma standing outdoors"
+          />
+          <figcaption className="photo-caption">
+            <span>Utkarsh Sharma</span>
+            <span>Frontend React Developer</span>
+          </figcaption>
+        </Motion.figure>
+      </div>
+    </header>
+  );
+};
+
+export default Hero;
