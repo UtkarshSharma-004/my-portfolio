@@ -21,7 +21,7 @@ const Experience = () => {
         transition={{ duration: 0.55 }}
       >
         <span className="section-kicker">Page 04 • Experience &amp; Learning</span>
-        <h2 className="section-title">The Journey So Far</h2>
+        <h2 className="section-title">The Journey from Code to Intelligence</h2>
         <div className="section-subtitle">
           Learning. Building. Growing.
         </div>
@@ -52,15 +52,16 @@ const Experience = () => {
             transition={{ delay: 0.08 }}
           >
             <span className="timeline-number">02</span>
-            <h3>Building Real-World Projects</h3>
+            <h3>Expanding the Engineering Toolkit</h3>
             <p>
-              Developed full-stack and frontend applications, machine learning
-              systems, responsive interfaces, and data-powered experiences.
+              Portfolio projects span responsive web applications, API-powered
+              interfaces, Python machine learning models, and deep learning
+              image classification.
             </p>
             <ul>
               <li>Reusable React components</li>
-              <li>Responsive layouts and APIs</li>
-              <li>Machine learning applications</li>
+              <li>REST and TMDB API integration</li>
+              <li>Python ML and deep learning projects</li>
             </ul>
           </Motion.article>
 
@@ -72,15 +73,15 @@ const Experience = () => {
             transition={{ delay: 0.16 }}
           >
             <span className="timeline-number">03</span>
-            <h3>Learning &amp; Growth</h3>
+            <h3>Building Toward Intelligent Applications</h3>
             <p>
-              Continuously improving through web development, machine learning,
-              responsive design, and modern tools.
+              Continuing to grow across full-stack engineering and AI/ML, with
+              a long-term goal of contributing to intelligent applications.
             </p>
             <ul>
-              <li>React and JavaScript</li>
-              <li>Python and scikit-learn</li>
-              <li>Clean code and collaboration</li>
+              <li>Frontend and application engineering</li>
+              <li>Machine learning and computer vision</li>
+              <li>Deep learning and practical experimentation</li>
             </ul>
           </Motion.article>
         </div>

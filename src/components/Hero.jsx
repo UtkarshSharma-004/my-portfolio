@@ -21,7 +21,9 @@ const Hero = () => {
           <h1 className="masthead-name">
             <span className="oldstyle">The</span> Utkarsh Times
           </h1>
-          <p className="masthead-tagline">Ideas. Interfaces. Impact.</p>
+          <p className="masthead-tagline">
+            Ideas. Interfaces. Intelligence. Impact.
+          </p>
         </div>
         <div className="masthead-side right">
           <strong>First Edition</strong><br />
@@ -32,7 +34,7 @@ const Hero = () => {
       <div className="edition-bar">
         <span>{date}</span>
         <span>A Portfolio by Utkarsh Sharma</span>
-        <span>Frontend • React • Machine Learning</span>
+        <span>Full Stack • AI • Machine Learning</span>
       </div>
 
       <div className="hero-grid">
@@ -42,17 +44,31 @@ const Hero = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.65 }}
         >
-          <span className="section-kicker">Cover Story</span>
+          <span className="section-kicker">Cover Story • Utkarsh Sharma</span>
           <h2 className="hero-headline">Who is Utkarsh?</h2>
           <p className="hero-subtitle">
-            A React Developer Building the Web, One Experience at a Time.
+            Full Stack Developer &amp; AI/ML Enthusiast
+          </p>
+          <p className="hero-supporting">
+            Building scalable digital experiences and exploring intelligent
+            technologies.
           </p>
           <p className="hero-intro">
-            With a passion for clean code, intuitive design, and impactful
-            solutions, Utkarsh Sharma builds responsive, production-ready
-            applications using modern frontend technologies. This portfolio
-            reflects real projects, technology that solves problems, and a
-            journey defined by continuous learning.
+            I&apos;m Utkarsh Sharma, a Full Stack Developer passionate about
+            building modern web applications and exploring the power of
+            Artificial Intelligence and Machine Learning. From responsive
+            interfaces and API-integrated applications to experimenting with
+            machine learning models, I enjoy turning complex ideas into
+            practical solutions. My interests include Full Stack Development,
+            Machine Learning, Deep Learning, and AI-powered applications.
+          </p>
+          <div className="editorial-labels" aria-label="Areas of focus">
+            <span>Full Stack Development</span>
+            <span>Machine Learning</span>
+            <span>Artificial Intelligence</span>
+          </div>
+          <p className="availability-note">
+            Open to Full Stack &amp; AI/ML opportunities
           </p>
           <a className="scroll-link" href="#about">
             Scroll to discover the story ↓
@@ -72,7 +88,7 @@ const Hero = () => {
           />
           <figcaption className="photo-caption">
             <span>Utkarsh Sharma</span>
-            <span>Frontend React Developer</span>
+            <span>Full Stack Developer • AI/ML Enthusiast</span>
           </figcaption>
         </Motion.figure>
       </div>

@@ -3,6 +3,8 @@ import { Menu, X } from "lucide-react";
 
 const links = [
   ["projects", "Projects"],
+  ["web-development", "Web Engineering"],
+  ["intelligence", "Intelligence Lab"],
   ["experience", "Experience"],
   ["about", "About"],
   ["contact", "Contact"],

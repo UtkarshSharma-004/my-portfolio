@@ -10,9 +10,10 @@ const Contact = () => {
         transition={{ duration: 0.55 }}
       >
         <span className="section-kicker">Final Edition • Correspondence</span>
-        <h2 className="section-title">Let&apos;s Connect</h2>
+        <h2 className="section-title">Let&apos;s Build Something Intelligent</h2>
         <div className="section-subtitle">
-          Open to internships, frontend roles, and collaborative projects.
+          Open to opportunities to build scalable applications and explore
+          intelligent technologies.
         </div>
       </Motion.div>
 
@@ -21,11 +22,20 @@ const Contact = () => {
           From Idea<br />to Interface
         </div>
         <div className="contact-copy">
-          <h3>Build Something Meaningful</h3>
+          <h3>Ideas into Intelligent Solutions</h3>
           <p>
-            Open to opportunities, collaboration, and building impactful
-            digital experiences.
+            I&apos;m open to opportunities where I can contribute to building
+            scalable applications, explore intelligent technologies, and solve
+            meaningful real-world problems. I&apos;m particularly interested in
+            Full Stack Development, Machine Learning, and Artificial
+            Intelligence.
           </p>
+          <div className="opportunity-labels">
+            <span>Full Stack Developer Roles</span>
+            <span>Machine Learning Engineer Roles</span>
+            <span>AI Engineer Roles</span>
+            <span>Collaborative Projects</span>
+          </div>
         </div>
         <div className="contact-links">
           <a
