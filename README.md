@@ -1,18 +1,108 @@
-# React + Vite
+# 🌐 My Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio repository! 
 
-Currently, two official plugins are available:
+This project showcases my skills, projects, experience, and journey as a developer. It is designed to provide an overview of my technical abilities and the work I have built.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+🔗 **Portfolio Website:** [utkarshsharma.tech](https://utkarshsharma.tech/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 👨‍💻 About Me
 
-## Expanding the ESLint configuration
+Hi, I'm **Utkarsh Sharma**.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# my-portfolio
-This is my new portfolio 
+I'm a passionate developer who enjoys building projects, learning new technologies, and solving real-world problems through code.
+
+I'm continuously improving my development skills and exploring new technologies to grow as a software developer.
+
+## ✨ Features
+
+- Clean and modern user interface
+- Responsive design
+- Personal introduction and profile
+- Skills and technologies showcase
+- Projects portfolio
+- Contact information
+
+## 🛠️ Technologies Used
+
+Add the technologies and tools used in this project:
+
+- HTML
+- CSS
+- JavaScript
+- React
+- Vite
+- Git & GitHub
+
+## 📂 Project Structure
+
+```text
+my-app/
+├── public/
+├── src/
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+## ⚙️ Run Locally
+
+Follow these steps to run the project on your local machine.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/UtkarshSharma-004/my-portfolio.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd my-portfolio
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Open in your browser**
+
+Visit the local URL displayed in your terminal.
+
+## 📸 Screenshots
+
+Add screenshots of your portfolio website here.
+
+## 📬 Contact
+
+- **GitHub:** [UtkarshSharma-004](https://github.com/UtkarshSharma-004)
+- **Portfolio:** Add your live portfolio link
+- **LinkedIn:** Add your LinkedIn profile
+
+## 🎯 Future Improvements
+
+- Add more projects
+- Improve UI and user experience
+- Add new technologies and features
+- Continuously optimize performance
+
+## ⭐ Support
+
+If you like this project, consider giving it a star on GitHub!
+
+---
+
+**Made with ❤️ by Utkarsh Sharma**
