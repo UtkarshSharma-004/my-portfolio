@@ -2,12 +2,40 @@ import { motion as Motion } from "framer-motion";
 
 const projects = [
   {
+    title: "Stadium Seat Booking System",
+    category: "web",
+    desc: "Developed a full-stack stadium seat booking platform featuring secure authentication and seat reservation workflows. Designed a normalized PostgreSQL database schema covering Stadium, Block, Seat, Booking, User, and Payment entities. Built REST APIs for booking management, seat availability, and payment workflows using efficient SQL queries. Improved booking retrieval through indexed queries and relational joins while maintaining transactional consistency.",
+    tech: "React.js • Flask • PostgreSQL • REST APIs",
+    art: "SEAT / 01",
+    details: [
+      ["Data model", "Stadium • Block • Seat • Booking • User • Payment"],
+      ["Engineering", "Indexed queries • Relational joins • Transactions"],
+    ],
+  },
+  {
     title: "E-Waste Image Classification",
     category: "intelligence",
-    desc: "Deep learning-based image classification system for e-waste categorization using CNN and EfficientNet with interactive deployment.",
-    tech: "TensorFlow • CNN • EfficientNet • Gradio",
+    desc: "Developed a transfer learning pipeline using EfficientNetV2B0 for multi-class e-waste image classification. Achieved over 98.5% validation accuracy through data augmentation and hyperparameter tuning. Optimized TensorFlow input pipelines for efficient GPU training and deployed the model using Gradio for browser-based inference.",
+    tech: "TensorFlow • EfficientNetV2B0 • Gradio",
     github: "https://github.com/UtkarshSharma-004/New_Edunet_GreenSkillsInternship",
     live: "https://e-wastes-detection.streamlit.app/",
+    art: "E-WASTE / CNN",
+    details: [
+      ["Architecture", "EfficientNetV2B0 • Transfer learning"],
+      ["Validation", "Over 98.5% accuracy"],
+    ],
+  },
+  {
+    title: "X-Ray Disease Detection Using CNN + Grad-CAM",
+    category: "intelligence",
+    desc: "Built a deep learning pipeline using transfer learning with ResNet18 to classify chest X-ray images. Processed more than 60K images using preprocessing, augmentation, and class imbalance handling. Implemented Grad-CAM visualization for explainable AI and deployed a Gradio application for real-time disease prediction and visualization.",
+    tech: "PyTorch • ResNet18 • Gradio • Grad-CAM",
+    art: "X-RAY / AI",
+    details: [
+      ["Architecture", "ResNet18 • Transfer learning"],
+      ["Dataset", "More than 60K images"],
+      ["Explainability", "Grad-CAM visualizations"],
+    ],
   },
   {
     title: "EHM Consultancy Corporate Website",
@@ -16,6 +44,7 @@ const projects = [
     tech: "React • Vite • Tailwind CSS • React Router",
     github: "https://github.com/milliondreamsblog/EHM_FT",
     live: "https://ehmconsultancy.co.in/",
+    art: "EHM",
   },
   {
     title: "Mobile Price Prediction",
@@ -24,6 +53,11 @@ const projects = [
     tech: "Python • Scikit-learn • Machine Learning • Streamlit",
     github: "https://github.com/UtkarshSharma-004/mobile-pricePrediction",
     live: "https://mobile-priceprediction-004.streamlit.app/",
+    art: "PRICE / ML",
+    details: [
+      ["Approach", "Regression models • Feature-based prediction"],
+      ["Interface", "Streamlit application"],
+    ],
   },
   {
     title: "MovieFlix-Us",
@@ -32,6 +66,7 @@ const projects = [
     tech: "React • JavaScript (ES6+) • TMDB API • React Router • Tailwind CSS",
     github: "https://github.com/UtkarshSharma-004/Movieflix-Us",
     live: "https://movieflix-us.netlify.app/",
+    art: "MOVIEFLIX",
   },
   {
     title: "Employee Salary Prediction System",
@@ -40,6 +75,11 @@ const projects = [
     tech: "Python • Machine Learning • Pandas • Scikit-learn",
     github: "https://github.com/UtkarshSharma-004/Employee_salary_prediction",
     live: "",
+    art: "SALARY / ML",
+    details: [
+      ["Approach", "Supervised learning • Feature engineering"],
+      ["Tools", "Python • Pandas • Scikit-learn"],
+    ],
   },
 ];
 
@@ -77,9 +117,8 @@ const Projects = () => {
         <span className="section-kicker">Applications • Interfaces • APIs</span>
         <h3 className="category-heading">Full Stack &amp; Web Development</h3>
         <p className="category-intro">
-          Reusable React interfaces, responsive experiences, and API-integrated
-          applications. My current portfolio highlights frontend work and
-          integrations; it does not document a backend framework or database.
+          Complete application development across user interfaces, backend
+          services, relational data, and API-driven workflows.
         </p>
         <div className="project-grid">
           {webProjects.map((project, index) => (
@@ -99,12 +138,11 @@ const Projects = () => {
           <span className="section-kicker">Special Technology Edition • AI &amp; ML</span>
           <h3 className="section-title">The Intelligence Lab</h3>
           <div className="section-subtitle">
-            Exploring Data. Training Models. Building Intelligent Solutions.
+            Building Intelligent Systems Through Data, Deep Learning, and AI.
           </div>
           <p className="lab-intro">
-            Practical project work in image classification and predictive
-            modeling—an exploration of intelligent systems, not a claim of
-            professional AI/ML engineering experience.
+            Practical work in computer vision, transfer learning, and
+            explainable AI through hands-on deep learning projects.
           </p>
         </Motion.div>
         <div className="projects-layout">
@@ -127,9 +165,11 @@ const Projects = () => {
             <h3>Technologies in Projects</h3>
             {[
               ["Python", "Programming"],
-              ["Scikit-learn", "Machine learning"],
+              ["PyTorch", "Deep learning"],
               ["TensorFlow", "Deep learning"],
-              ["Streamlit", "ML interface"],
+              ["ResNet18", "Image classification"],
+              ["EfficientNetV2B0", "Image classification"],
+              ["Grad-CAM", "Explainable AI"],
               ["Gradio", "Model interface"],
             ].map(([name, detail]) => (
               <div className="tech-entry" key={name}>
@@ -158,55 +198,29 @@ function ProjectArticle({ project, index, intelligence = false }) {
       </span>
       <h3>{project.title}</h3>
       <div className={`project-art${intelligence ? " ai-project-art" : ""}`} aria-hidden="true">
-        {intelligence ? "⌘" : "WEB"}
+        {project.art || (intelligence ? "AI / ML" : "WEB")}
       </div>
       <p>{project.desc}</p>
-      {intelligence && (
+      {project.details && (
         <div className="project-details">
-          <p><strong>Problem:</strong> {getProblem(project.title)}</p>
-          <p><strong>Solution:</strong> {getSolution(project.title)}</p>
-          <p><strong>Explored:</strong> {getTopics(project.title)}</p>
+          {project.details.map(([label, detail]) => (
+            <p key={label}><strong>{label}:</strong> {detail}</p>
+          ))}
         </div>
       )}
       <p className="project-tech">Technology: {project.tech}</p>
-      <div className="project-links">
-        <a href={project.github} target="_blank" rel="noreferrer">GitHub →</a>
-        {project.live && (
-          <a href={project.live} target="_blank" rel="noreferrer">Live Demo →</a>
-        )}
-      </div>
+      {(project.github || project.live) && (
+        <div className="project-links">
+          {project.github && (
+            <a href={project.github} target="_blank" rel="noreferrer">GitHub →</a>
+          )}
+          {project.live && (
+            <a href={project.live} target="_blank" rel="noreferrer">Live Demo →</a>
+          )}
+        </div>
+      )}
     </Motion.article>
   );
-}
-
-function getProblem(title) {
-  if (title === "E-Waste Image Classification") {
-    return "Recognizing and categorizing e-waste from images.";
-  }
-  if (title === "Mobile Price Prediction") {
-    return "Estimating mobile price ranges from hardware specifications.";
-  }
-  return "Estimating employee salaries with a supervised learning model.";
-}
-
-function getSolution(title) {
-  if (title === "E-Waste Image Classification") {
-    return "A CNN/EfficientNet image classification system with an interactive deployment.";
-  }
-  if (title === "Mobile Price Prediction") {
-    return "A feature-based prediction app using multiple regression models and an interactive Streamlit interface.";
-  }
-  return "A machine learning model using supervised learning and feature engineering.";
-}
-
-function getTopics(title) {
-  if (title === "E-Waste Image Classification") {
-    return "Deep Learning • CNN • EfficientNet • TensorFlow • Gradio";
-  }
-  if (title === "Mobile Price Prediction") {
-    return "Python • Regression • Scikit-learn • Streamlit";
-  }
-  return "Python • Supervised Learning • Pandas • Scikit-learn";
 }
 
 export default Projects;

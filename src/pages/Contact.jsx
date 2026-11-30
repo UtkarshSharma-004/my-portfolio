@@ -12,8 +12,8 @@ const Contact = () => {
         <span className="section-kicker">Final Edition • Correspondence</span>
         <h2 className="section-title">Let&apos;s Build Something Intelligent</h2>
         <div className="section-subtitle">
-          Open to opportunities to build scalable applications and explore
-          intelligent technologies.
+          Software engineering, backend development, and AI for meaningful
+          digital solutions.
         </div>
       </Motion.div>
 
@@ -22,13 +22,11 @@ const Contact = () => {
           From Idea<br />to Interface
         </div>
         <div className="contact-copy">
-          <h3>Ideas into Intelligent Solutions</h3>
           <p>
-            I&apos;m open to opportunities where I can contribute to building
-            scalable applications, explore intelligent technologies, and solve
-            meaningful real-world problems. I&apos;m particularly interested in
-            Full Stack Development, Machine Learning, and Artificial
-            Intelligence.
+            I&apos;m interested in opportunities where I can combine software
+            engineering, backend development, and Artificial Intelligence to
+            create meaningful digital solutions. I&apos;m open to Full Stack
+            Developer, Machine Learning Engineer, and AI Engineer opportunities.
           </p>
           <div className="opportunity-labels">
             <span>Full Stack Developer Roles</span>

@@ -13,9 +13,12 @@ const Hero = () => {
     <header id="top" className="newspaper-shell">
       <div className="masthead">
         <div className="masthead-side">
-          <strong>Friday Edition</strong><br />
+          {/* <strong>Friday Edition</strong><br />
           New Delhi, India<br />
-          Vol. I • No. 01
+          Vol. I • No. 01 */}
+          <strong>First Edition</strong><br />
+          Special Portfolio Issue<br />
+          Est. 2024
         </div>
         <div>
           <h1 className="masthead-name">
@@ -25,11 +28,11 @@ const Hero = () => {
             Ideas. Interfaces. Intelligence. Impact.
           </p>
         </div>
-        <div className="masthead-side right">
+        {/* <div className="masthead-side right">
           <strong>First Edition</strong><br />
           Special Portfolio Issue<br />
           Est. 2024
-        </div>
+        </div> */}
       </div>
       <div className="edition-bar">
         <span>{date}</span>
@@ -47,28 +50,38 @@ const Hero = () => {
           <span className="section-kicker">Cover Story • Utkarsh Sharma</span>
           <h2 className="hero-headline">Who is Utkarsh?</h2>
           <p className="hero-subtitle">
-            Full Stack Developer &amp; AI/ML Enthusiast
+            Building Scalable
+            <br />
+            Applications.
+            <br />
+            Exploring Intelligent
+            <br />
+            Solutions.
           </p>
           <p className="hero-supporting">
-            Building scalable digital experiences and exploring intelligent
-            technologies.
+            Engineering scalable applications. Exploring the future of
+            intelligence.
           </p>
           <p className="hero-intro">
-            I&apos;m Utkarsh Sharma, a Full Stack Developer passionate about
-            building modern web applications and exploring the power of
-            Artificial Intelligence and Machine Learning. From responsive
-            interfaces and API-integrated applications to experimenting with
-            machine learning models, I enjoy turning complex ideas into
-            practical solutions. My interests include Full Stack Development,
-            Machine Learning, Deep Learning, and AI-powered applications.
+            I&apos;m Utkarsh Sharma, a Full Stack Developer with a strong
+            interest in Artificial Intelligence and Machine Learning. I enjoy
+            developing complete web applications, designing efficient backend
+            systems, working with databases, and exploring intelligent
+            solutions using Machine Learning and Deep Learning. With hands-on
+            experience in React, Flask, PostgreSQL, Python, TensorFlow, and
+            PyTorch, I enjoy combining software engineering with AI to solve
+            real-world problems. My long-term goal is to grow as an AI/ML
+            Engineer and contribute to building intelligent, impactful
+            technologies.
           </p>
           <div className="editorial-labels" aria-label="Areas of focus">
             <span>Full Stack Development</span>
-            <span>Machine Learning</span>
-            <span>Artificial Intelligence</span>
+            <span>AI &amp; Machine Learning</span>
+            <span>Backend &amp; Databases</span>
           </div>
           <p className="availability-note">
-            Open to Full Stack &amp; AI/ML opportunities
+            Open to Full Stack Developer, Machine Learning Engineer, and AI
+            Engineer opportunities.
           </p>
           <a className="scroll-link" href="#about">
             Scroll to discover the story ↓
@@ -88,7 +101,7 @@ const Hero = () => {
           />
           <figcaption className="photo-caption">
             <span>Utkarsh Sharma</span>
-            <span>Full Stack Developer • AI/ML Enthusiast</span>
+            <span>Full Stack Developer • AI &amp; ML Enthusiast</span>
           </figcaption>
         </Motion.figure>
       </div>
